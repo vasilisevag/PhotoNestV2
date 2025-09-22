@@ -1,0 +1,5 @@
+C:/Users/Vasilis/Desktop/Programming/PhotoNestV2/build/Desktop_Qt_6_9_1_MSVC2022_64bit-Debug/CMakeFiles/PhotoNestV2.dir
+C:/Users/Vasilis/Desktop/Programming/PhotoNestV2/build/Desktop_Qt_6_9_1_MSVC2022_64bit-Debug/CMakeFiles/edit_cache.dir
+C:/Users/Vasilis/Desktop/Programming/PhotoNestV2/build/Desktop_Qt_6_9_1_MSVC2022_64bit-Debug/CMakeFiles/rebuild_cache.dir
+C:/Users/Vasilis/Desktop/Programming/PhotoNestV2/build/Desktop_Qt_6_9_1_MSVC2022_64bit-Debug/CMakeFiles/PhotoNestV2_autogen_timestamp_deps.dir
+C:/Users/Vasilis/Desktop/Programming/PhotoNestV2/build/Desktop_Qt_6_9_1_MSVC2022_64bit-Debug/CMakeFiles/PhotoNestV2_autogen.dir
