@@ -1,0 +1,9 @@
+# Qt build directory
+build/
+
+# Qt Creator IDE files
+.pro.user
+.qtc/
+
+# CMake build directory
+cmake-build-/
